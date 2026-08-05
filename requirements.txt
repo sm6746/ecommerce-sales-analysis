@@ -3,3 +3,4 @@ pandas
 pyyaml
 openpyxl
 numpy
+matplotlib

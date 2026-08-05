@@ -189,7 +189,7 @@ def generate_returns(orders: pd.DataFrame, items: pd.DataFrame) -> pd.DataFrame:
 # ─── Main ─────────────────────────────────────────────────────────────────────
 
 def main():
-    print("[DATA] Generating synthetic e-commerce data...")
+    print(" Generating synthetic e-commerce data...")
 
     customers = generate_customers(N_CUSTOMERS)
     print(f"  [OK] Customers : {len(customers):,}")
@@ -209,7 +209,7 @@ def main():
     print(f"  [OK] Returns   : {len(returns):,}")
     returns.to_csv(f"{RAW_DIR}/returns.csv", index=False)
 
-    print("\n[OK] Data generation complete. Files saved to:", RAW_DIR)
+    print("\n Data generation complete. Files saved to:", RAW_DIR)
 
 
 if __name__ == "__main__":

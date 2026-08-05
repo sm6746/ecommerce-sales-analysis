@@ -1,0 +1,33 @@
+project:
+  name: "E-Commerce Sales Analysis"
+  version: "1.0.0"
+  company: "RetailCo Analytics"
+
+database:
+  path: "data/ecommerce.db"
+
+paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  reports: "data/reports"
+
+reporting:
+  company_name: "RetailCo International"
+  fiscal_year_start_month: 1  # January
+  currency_symbol: "$"
+  report_prefix: "ecommerce_report"
+
+kpis:
+  revenue_targets:
+    monthly: 150000
+    quarterly: 450000
+    annual: 1800000
+  aov_target: 120
+  return_rate_threshold: 0.08   # 8% max acceptable
+
+categories:
+  - Electronics
+  - Apparel
+  - Home & Kitchen
+  - Sports & Outdoors
+  - Books & Media
